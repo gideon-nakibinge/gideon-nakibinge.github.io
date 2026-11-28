@@ -290,3 +290,11 @@ audio{width:100%;margin:.2rem 0 .3rem;}
 .award-when{font:500 .8rem/1.4 var(--mono);color:var(--muted);}
 .award-links{font-size:.92rem;}
 .stat .num{white-space:nowrap;}
+
+/* Audio summary */
+.listen{display:flex;flex-direction:column;gap:.55rem;align-items:flex-start;}
+.btn-listen{background:var(--accent);color:#fff;cursor:pointer;font-family:inherit;}
+.btn-listen:hover{filter:brightness(1.08);}
+.btn-listen[aria-pressed="true"]{background:#ef4444;}
+.listen-meta{font-size:.82rem;color:var(--muted);}
+.listen-script{margin:0;font-size:.9rem;color:var(--muted);}
