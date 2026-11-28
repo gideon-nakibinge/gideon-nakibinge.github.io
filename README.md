@@ -1,25 +1,25 @@
-# My Academic Site (Template)
+# gideon-nakibinge.github.io
 
-A GitHub Pages–ready Jekyll template that reproduces the structure and major features of ibaino.net without copying any proprietary content.
+Personal academic website of Gideon Nakibinge, built with Jekyll and served by GitHub Pages.
 
-## How to use
+## Structure
 
-1. **Download** the ZIP.
-2. **Extract** it and push to a new GitHub repository:
+| File | Page |
+| --- | --- |
+| `index.md` | About (biography, research interests, current work) |
+| `research.md` | Research projects |
+| `publications.md` | Publications and manuscripts |
+| `cv.md` | Curriculum vitae |
+| `_config.yml` | Site title, navigation, and contact details shown in the sidebar |
+| `_layouts/default.html`, `_includes/sidebar.html` | Page template and profile sidebar |
+| `assets/css/style.css` | Styles |
 
-   ```bash
-   unzip ibaino-template.zip
-   cd ibaino-template
-   git init
-   git add .
-   git commit -m "First commit – site scaffold"
-   gh repo create your-username/your-sitename --public
-   git push -u origin main
-   ```
+Contact details and profile links (Google Scholar, ORCID, LinkedIn, Medium) live under `author:` in `_config.yml`; empty values are hidden.
+Text marked with `class="todo"` renders as a yellow placeholder and should be replaced before publishing.
 
-3. **Enable GitHub Pages** in repository settings, using the *main* branch and */ (root)* as the source.
+## Local preview
 
-After about a minute your site will be live at  
-`https://your-username.github.io/your-sitename/`.
-
-Now edit the Markdown files and CSS to make it yours!
+```bash
+gem install bundler jekyll
+jekyll serve
+```
