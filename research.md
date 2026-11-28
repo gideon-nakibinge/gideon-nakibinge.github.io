@@ -24,6 +24,7 @@ description: >-
   <aside><dl>
     <dt>Programme</dt><dd>MSc Computer Science, Makerere University</dd>
     <dt>Timeline</dt><dd>2023 – 2027</dd>
+    <dt>Support</dt><dd>Chinese Government (CSC) Scholarship</dd>
     <dt>Supervisor(s)</dt><dd><span class="todo">to add</span></dd>
     <dt>Links</dt><dd><span class="todo">code / preprint when public</span></dd>
   </dl></aside>
@@ -40,6 +41,7 @@ description: >-
   <aside><dl>
     <dt>Institution</dt><dd>Wuhan University of Technology, China</dd>
     <dt>Started</dt><dd>October 2026</dd>
+    <dt>Funding</dt><dd>Chinese Government (CSC) Scholarship</dd>
     <dt>Supervisor</dt><dd><span class="todo">to add</span></dd>
   </dl></aside>
 </article>
