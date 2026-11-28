@@ -11,7 +11,7 @@ description: >-
   {% include hero-plot.svg %}
   <div class="wrap hero-inner">
     <div>
-      <p class="eyebrow">Data Science · Statistics · Privacy-Preserving ML</p>
+      <p class="eyebrow">Data Science · Statistics · Optimization · Privacy-Preserving ML</p>
       <h1>Gideon Nakibinge</h1>
       <p class="tagline">I build <span class="grad">statistically rigorous, privacy-preserving</span> machine learning for problems that matter in Africa, from secure fraud detection in mobile money to health and climate.</p>
       <p class="summary">MSc candidate in Computer Science (Data Science &amp; AI) at Makerere University, MS student in Statistics at Wuhan University of Technology, Data Solutions Analyst at Daily Monitor Publications Limited, and recipient of the Chinese Government (CSC) Scholarship.</p>
@@ -52,8 +52,8 @@ description: >-
     <div>
       <p class="kicker">About</p>
       <div class="section-head"><h2>Statistics meets secure machine learning</h2></div>
-      <p>My research focuses on <strong>privacy-preserving machine learning</strong>, with an emphasis on secure fraud detection in mobile money systems through <strong>homomorphic encryption</strong> and modern machine learning models. I am also interested in applications of AI to health and climate.</p>
-      <p>My MS in Statistics at Wuhan University of Technology is funded by the <strong>Chinese Government (CSC) Scholarship</strong>, which supports my graduate study in statistics and my research on privacy-preserving machine learning.</p>
+      <p>My MSc research in Computer Science at Makerere University focuses on <strong>privacy-preserving machine learning</strong>, with an emphasis on secure fraud detection in mobile money systems through <strong>homomorphic encryption</strong> and modern machine learning models. I am also interested in applications of AI to health and climate.</p>
+      <p>My MS in Statistics at Wuhan University of Technology is funded by the <strong>Chinese Government (CSC) Scholarship</strong>, where my research is on <strong>data optimization</strong>, currently <strong>offline multi-objective optimization</strong>: finding the best trade-offs between competing objectives using only previously collected data.</p>
       <p>Alongside my studies I work as a <strong>Data Solutions Analyst at Daily Monitor Publications Limited</strong>. I previously spent four years as a Data Analyst at Save the Children International on the Saving Women and Premature Babies (SWAP) project, designing assessment tools, overseeing data collection and analysis, and supporting monitoring, evaluation and research for evidence-based decision-making.</p>
       <p>I hold a B.Sc. in Statistics (Statistical Computing) from Makerere University and have also worked as a Quantitative Researcher at Vashi Impact Group and as a Data Analyst at Bronkar (U) Limited.</p>
       <p class="quote">I believe in the transformative power of computational technology and intelligence to tackle complex societal challenges and improve people's lives.</p>
@@ -63,12 +63,12 @@ description: >-
         <h3>Research interests</h3>
         <ul class="chips">
           <li>Privacy-preserving ML</li><li>Homomorphic encryption</li><li>Fraud detection</li>
-          <li>Digital financial services</li><li>Statistical learning</li><li>Explainable AI</li>
+          <li>Digital financial services</li><li>Multi-objective optimization</li><li>Data optimization</li><li>Statistical learning</li><li>Explainable AI</li>
           <li>Time-series forecasting</li><li>AI for health</li><li>AI for climate</li>
         </ul>
       </div>
       <div class="panel" style="margin-top:1.25rem">
-        <h3>Listen: audio introduction</h3>
+        <h3>Listen: audio summary</h3>
         {% include audio-player.html %}
       </div>
     </div>
@@ -83,16 +83,16 @@ description: >-
       <a class="more" href="{{ '/research/' | relative_url }}">All research {% include icon.html name="arrow" %}</a>
     </div>
     <div class="cards">
-      {% include project-card.html viz="viz-ppml.svg" status="In progress" url="/research/#ppml"
+      {% include project-card.html viz="viz-ppml.svg" status="Final revision" url="/research/#ppml"
          title="Privacy-Preserving ML for Mobile Money Fraud Detection"
-         meta="MSc research · Makerere University"
-         summary="Training and evaluating fraud-detection models on homomorphically encrypted transactions, so sensitive financial data is never exposed in plaintext."
+         meta="MSc Computer Science dissertation · Makerere University"
+         summary="Encrypted XGBoost and neural-network inference that flags fraud without ever decrypting transactions. Matches the plain models' decisions 100%, at about 28 ms per transaction."
          tags="homomorphic encryption, XGBoost, fraud detection" %}
-      {% include project-card.html viz="viz-stats.svg" status="In progress" url="/research/#ms-statistics"
-         title="MS in Statistics"
-         meta="Wuhan University of Technology · CSC Scholar · since Oct 2026"
-         summary="Graduate training in statistical theory and methodology, building on an undergraduate foundation in statistical computing."
-         tags="statistical inference, modelling" %}
+      {% include project-card.html viz="viz-pareto.svg" status="In progress" url="/research/#ms-statistics"
+         title="Offline Multi-Objective Optimization"
+         meta="MS Statistics research · Wuhan University of Technology · CSC Scholar"
+         summary="Data optimization research: finding Pareto-optimal trade-offs between competing objectives from a fixed, previously collected dataset, without new costly evaluations."
+         tags="multi-objective optimization, surrogate models, offline optimization" %}
       {% include project-card.html viz="viz-ts.svg" status="Manuscript" muted=true url="/research/#forecasting"
          title="Trustworthy Deep Learning for Stock Index Forecasting"
          meta="Co-authored paper"
@@ -118,7 +118,7 @@ description: >-
       </div>
       <div class="panel">
         <h3><span class="ix">02</span> Machine learning</h3>
-        <ul class="chips"><li>Gradient boosting (XGBoost)</li><li>Deep learning</li><li>RNN / LSTM</li><li>Attention models</li><li>Explainable AI</li><li>Time-series forecasting</li></ul>
+        <ul class="chips"><li>Surrogate modelling</li><li>Multi-objective optimization</li><li>Evolutionary algorithms (NSGA-II/III)</li><li>Gradient boosting (XGBoost)</li><li>Deep learning</li><li>RNN / LSTM</li><li>Attention models</li><li>Explainable AI</li><li>Time-series forecasting</li></ul>
       </div>
       <div class="panel">
         <h3><span class="ix">03</span> Privacy &amp; security</h3>
@@ -145,7 +145,7 @@ description: >-
       <p class="kicker">Education</p>
       <h3>Academic</h3>
       <ol class="timeline">
-        <li class="current"><span class="when">Oct 2026 – present</span><p class="title">MS in Statistics</p><span class="org">Wuhan University of Technology</span><p>Chinese Government (CSC) Scholarship</p></li>
+        <li class="current"><span class="when">Oct 2026 – present</span><p class="title">MS in Statistics</p><span class="org">Wuhan University of Technology</span><p>Data optimization · Chinese Government (CSC) Scholarship</p></li>
         <li class="current"><span class="when">2023 – 2027 (expected)</span><p class="title">MSc in Computer Science</p><span class="org">Makerere University</span><p>Data Science &amp; AI</p></li>
         <li><span class="when">2017 – 2020</span><p class="title">B.Sc. in Statistics</p><span class="org">Makerere University</span><p>Statistical Computing · CGPA 3.9/5.0</p></li>
       </ol>
@@ -163,7 +163,7 @@ description: >-
         <p class="award-when">2026</p>
         <h3>Chinese Government Scholarship (CSC)</h3>
         <p>Awarded by the China Scholarship Council to fund graduate study at Wuhan University of Technology.</p>
-        <p class="award-links">Supports: <a href="{{ '/research/#ms-statistics' | relative_url }}">MS in Statistics</a> · <a href="{{ '/research/#ppml' | relative_url }}">Privacy-preserving ML research</a></p>
+        <p class="award-links">Supports: <a href="{{ '/research/#ms-statistics' | relative_url }}">MS in Statistics: offline multi-objective optimization research</a></p>
       </div>
     </div>
   </div>

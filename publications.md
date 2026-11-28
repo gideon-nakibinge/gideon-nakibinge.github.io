@@ -15,6 +15,8 @@ description: Publications and manuscripts by Gideon Nakibinge.
 
 <h2>Manuscripts</h2>
 <ol class="pubs">
+  <li><span class="status">In preparation</span><br>
+    <span class="me">Nakibinge, G.</span>, <span class="todo">co-authors</span>. <span class="todo">Working title</span>: an offline multi-objective optimization method using stacked surrogates and front-weighted model selection. <span class="venue">MS Statistics research, Wuhan University of Technology.</span></li>
   <li><span class="status muted">Manuscript</span><br>
     <span class="todo">Co-authors</span>, <span class="me">Nakibinge, G.</span> Trustworthy deep learning for stock index forecasting <span class="todo">confirm exact title</span>. A hybrid RNN–LSTM model with attention and explainability for multi-step forecasting. <span class="todo">status, venue and year</span></li>
 </ol>

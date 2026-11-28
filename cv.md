@@ -10,18 +10,18 @@ description: Curriculum vitae of Gideon Nakibinge.
 <div>
 
 <h2>Biography</h2>
-<p class="bio">Gideon Nakibinge is an MSc candidate in Computer Science at Makerere University, specialising in Data Science and Artificial Intelligence, and an MS student in Statistics at Wuhan University of Technology, China (since October 2026). His research focuses on privacy-preserving machine learning, particularly secure fraud detection in mobile money systems using homomorphic encryption and modern machine learning models, with further interests in AI for health and climate. His MS is funded by the Chinese Government (CSC) Scholarship. He holds a B.Sc. in Statistics (Statistical Computing) from Makerere University and works as a Data Solutions Analyst at Daily Monitor Publications Limited, having previously spent four years as a Data Analyst at Save the Children International.</p>
+<p class="bio">Gideon Nakibinge is an MSc candidate in Computer Science at Makerere University, specialising in Data Science and Artificial Intelligence, and an MS student in Statistics at Wuhan University of Technology, China (since October 2026). His MSc research focuses on privacy-preserving machine learning, particularly secure fraud detection in mobile money systems using homomorphic encryption. His MS research, funded by the Chinese Government (CSC) Scholarship, is in data optimization, currently offline multi-objective optimization. He is also interested in AI for health and climate. He holds a B.Sc. in Statistics (Statistical Computing) from Makerere University and works as a Data Solutions Analyst at Daily Monitor Publications Limited, having previously spent four years as a Data Analyst at Save the Children International.</p>
 
 <h2>Education</h2>
 <ol class="timeline">
-  <li class="current"><span class="when">Oct 2026 – present</span><p class="title">MS in Statistics</p><span class="org">Wuhan University of Technology, Wuhan, China</span><p>Funded by the Chinese Government (CSC) Scholarship.</p><p><span class="todo">thesis or focus area</span></p></li>
-  <li class="current"><span class="when">2023 – 2027 (expected)</span><p class="title">MSc in Computer Science</p><span class="org">Makerere University, Kampala, Uganda</span><p>Specialisation: Data Science and Artificial Intelligence. Research: privacy-preserving machine learning for mobile money fraud detection.</p></li>
+  <li class="current"><span class="when">Oct 2026 – present</span><p class="title">MS in Statistics</p><span class="org">Wuhan University of Technology, Wuhan, China</span><p>Research: data optimization, currently offline multi-objective optimization. Funded by the Chinese Government (CSC) Scholarship.</p></li>
+  <li class="current"><span class="when">2023 – 2027 (expected)</span><p class="title">MSc in Computer Science</p><span class="org">Makerere University, Kampala, Uganda</span><p>Specialisation: Data Science and Artificial Intelligence. Dissertation: privacy-preserving machine learning for mobile money fraud detection (encrypted XGBoost and neural-network inference). Supervisor: Mr. Denish Azamuke. <a href="https://github.com/NAKIBINGEGIDEON/privacy-preserving-fraud-detection">Code</a>.</p></li>
   <li><span class="when">2017 – 2020</span><p class="title">B.Sc. in Statistics</p><span class="org">Makerere University, Kampala, Uganda</span><p>Major: Statistical Computing. CGPA 3.9 / 5.0 (Second Class Upper).</p></li>
 </ol>
 
 <h2>Honors &amp; awards</h2>
 <ol class="timeline">
-  <li class="current"><span class="when">2026</span><p class="title">Chinese Government Scholarship (CSC)</p><span class="org">China Scholarship Council</span><p>Scholarship for graduate study at Wuhan University of Technology, supporting the <a href="{{ '/research/#ms-statistics' | relative_url }}">MS in Statistics</a> and <a href="{{ '/research/#ppml' | relative_url }}">privacy-preserving ML research</a>.</p></li>
+  <li class="current"><span class="when">2026</span><p class="title">Chinese Government Scholarship (CSC)</p><span class="org">China Scholarship Council</span><p>Scholarship for graduate study at Wuhan University of Technology, supporting the <a href="{{ '/research/#ms-statistics' | relative_url }}">MS in Statistics and its optimization research</a>.</p></li>
 </ol>
 
 <h2>Professional experience</h2>
@@ -34,8 +34,8 @@ description: Curriculum vitae of Gideon Nakibinge.
 
 <h2>Research</h2>
 <ul>
-  <li><strong>Privacy-preserving ML for mobile money fraud detection</strong> (MSc research, in progress)</li>
-  <li><strong>MS in Statistics research</strong> (in progress) <span class="todo">project title</span></li>
+  <li><strong>Privacy-preserving ML for mobile money fraud detection</strong> (MSc dissertation, final revision; <a href="https://github.com/NAKIBINGEGIDEON/privacy-preserving-fraud-detection">code</a>)</li>
+  <li><strong>Offline multi-objective optimization</strong> (MS Statistics research, Wuhan University of Technology, in progress)</li>
   <li><strong>Trustworthy deep learning for stock index forecasting</strong> (co-authored manuscript)</li>
 </ul>
 <p>Details on the <a href="{{ '/research/' | relative_url }}">Research</a> page; papers on the <a href="{{ '/publications/' | relative_url }}">Publications</a> page.</p>
@@ -53,7 +53,7 @@ description: Curriculum vitae of Gideon Nakibinge.
   </div>
   <div class="panel">
     <h3>Skills</h3>
-    <ul class="chips"><li>Statistical modelling</li><li>Survey design</li><li>M&amp;E</li><li>XGBoost</li><li>Deep learning</li><li>Explainable AI</li><li>Homomorphic encryption</li></ul>
+    <ul class="chips"><li>Statistical modelling</li><li>Survey design</li><li>M&amp;E</li><li>XGBoost</li><li>Deep learning</li><li>Explainable AI</li><li>Homomorphic encryption</li><li>Multi-objective optimization</li><li>Surrogate modelling</li></ul>
     <p class="small" style="margin:.9rem 0 0"><span class="todo">Add languages and tools</span></p>
   </div>
   <div class="panel">

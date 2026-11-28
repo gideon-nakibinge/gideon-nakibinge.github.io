@@ -15,32 +15,34 @@ description: >-
 
 <article class="project" id="ppml">
   <div>
-    <span class="status">In progress</span>
+    <span class="status">Dissertation in final revision</span>
     <h3>Privacy-Preserving Machine Learning for Mobile Money Fraud Detection</h3>
     <p>Mobile money is the backbone of digital payments across East Africa, and fraud detection on these platforms depends on highly sensitive transaction data. This project studies how fraud-detection models can be trained and evaluated on <strong>homomorphically encrypted</strong> transaction data, allowing a third party to compute on the data without ever seeing it in plaintext.</p>
-    <p>The work combines homomorphic encryption with gradient-boosted decision trees (XGBoost) and examines the trade-offs between detection performance, computational cost and the strength of the privacy guarantee.</p>
-    <ul class="chips mono"><li>homomorphic encryption</li><li>privacy-preserving ML</li><li>XGBoost</li><li>fraud detection</li></ul>
+    <p>The system runs <strong>encrypted inference</strong> for both gradient-boosted trees (XGBoost) and a neural network. On the MoMTSim synthetic mobile money dataset (about 1.7 million transactions), the encrypted models make exactly the same decisions as their unencrypted versions, at about 28 ms per transaction for encrypted XGBoost; the encrypted neural network scores over 340,000 transactions in under a minute in batch mode. The dissertation also adds account-history features to improve detection of rare fraud cases.</p>
+    <ul class="chips mono"><li>homomorphic encryption</li><li>privacy-preserving ML</li><li>XGBoost</li><li>fraud detection</li><li>encrypted inference</li></ul>
   </div>
   <aside><dl>
     <dt>Programme</dt><dd>MSc Computer Science, Makerere University</dd>
     <dt>Timeline</dt><dd>2023 – 2027</dd>
-    <dt>Support</dt><dd>Chinese Government (CSC) Scholarship</dd>
-    <dt>Supervisor(s)</dt><dd><span class="todo">to add</span></dd>
-    <dt>Links</dt><dd><span class="todo">code / preprint when public</span></dd>
+    <dt>Supervisor</dt><dd>Mr. Denish Azamuke</dd>
+    <dt>Data</dt><dd>MoMTSim synthetic mobile money transactions</dd>
+    <dt>Code</dt><dd><a href="https://github.com/NAKIBINGEGIDEON/privacy-preserving-fraud-detection">GitHub repository</a></dd>
   </dl></aside>
 </article>
 
 <article class="project" id="ms-statistics">
   <div>
     <span class="status">In progress</span>
-    <h3>MS in Statistics</h3>
-    <p>Graduate study in statistical theory and methodology at Wuhan University of Technology, China, building on an undergraduate background in statistical computing.</p>
-    <p><span class="todo">Add thesis or project title and a two to three sentence summary of the research question and methods</span></p>
-    <ul class="chips mono"><li>statistical inference</li><li>modelling</li></ul>
+    <h3>Offline Multi-Objective Optimization</h3>
+    <p class="muted small" style="margin:0">MS in Statistics research · Wuhan University of Technology</p>
+    <p>My MS research at Wuhan University of Technology is in <strong>data optimization</strong>. I am currently working on <strong>offline multi-objective optimization</strong>: many real problems involve several objectives that pull against each other, and evaluating new candidate solutions can be expensive or impossible. Offline methods learn from a fixed, previously collected dataset to find a set of good trade-off (Pareto-optimal) solutions without further costly evaluations.</p>
+    <p>I am developing a method that combines <strong>stacked surrogate models</strong> with <strong>front-weighted model selection</strong>, and pools candidate solutions from several search pipelines before choosing the final set. It is benchmarked on real-world engineering problems (the RE suite) and a portfolio-optimization problem against leading offline methods, including IBMS (Liu, Wang &amp; Jin, 2023), DOMOO, and NSGA-II/III. Results so far are consistently competitive or better, with the largest gains on harder, small-data problems with three or more objectives. A first paper is in preparation.</p>
+    <ul class="chips mono"><li>data optimization</li><li>multi-objective optimization</li><li>offline optimization</li><li>Pareto front</li><li>surrogate models</li><li>evolutionary algorithms</li></ul>
   </div>
   <aside><dl>
-    <dt>Institution</dt><dd>Wuhan University of Technology, China</dd>
+    <dt>Programme</dt><dd>MS Statistics, Wuhan University of Technology, China</dd>
     <dt>Started</dt><dd>October 2026</dd>
+    <dt>Output</dt><dd>Paper 1 in preparation</dd>
     <dt>Funding</dt><dd>Chinese Government (CSC) Scholarship</dd>
     <dt>Supervisor</dt><dd><span class="todo">to add</span></dd>
   </dl></aside>
