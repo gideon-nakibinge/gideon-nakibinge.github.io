@@ -1,0 +1,10 @@
+<article class="card">
+  <div class="card-visual">{% include {{ include.viz }} %}</div>
+  <div class="card-body">
+    <span class="status{% if include.muted %} muted{% endif %}">{{ include.status }}</span>
+    <h3><a href="{{ include.url | relative_url }}">{{ include.title }}</a></h3>
+    <p class="meta">{{ include.meta }}</p>
+    <p>{{ include.summary }}</p>
+    <ul class="chips mono">{% assign tags = include.tags | split: "," %}{% for t in tags %}<li>{{ t | strip }}</li>{% endfor %}</ul>
+  </div>
+</article>

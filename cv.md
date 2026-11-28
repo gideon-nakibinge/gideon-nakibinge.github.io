@@ -1,92 +1,63 @@
 ---
 title: CV
+eyebrow: Curriculum vitae
+heading: Gideon Nakibinge
+lede: Data scientist and statistician · privacy-preserving machine learning
 permalink: /cv/
 description: Curriculum vitae of Gideon Nakibinge.
 ---
+<div class="content"><div class="wrap cv-grid">
+<div>
 
-<h1>Curriculum Vitae</h1>
-<p class="lede">Brief CV. <span class="todo">Add a link to a full PDF CV, e.g. /assets/cv/gideon-nakibinge-cv.pdf</span></p>
+<h2>Biography</h2>
+<p class="bio">Gideon Nakibinge is an MSc candidate in Computer Science at Makerere University, specialising in Data Science and Artificial Intelligence, and an MS student in Statistics at Wuhan University of Technology, China (since October 2026). His research focuses on privacy-preserving machine learning, particularly secure fraud detection in mobile money systems using homomorphic encryption and modern machine learning models, with further interests in AI for health and climate. He holds a B.Sc. in Statistics (Statistical Computing) from Makerere University and works as a Data Analyst at Save the Children International, where he leads data design, analysis and monitoring to support evidence-based decision-making.</p>
 
-## Biography
+<h2>Education</h2>
+<ol class="timeline">
+  <li class="current"><span class="when">Oct 2026 – present</span><p class="title">MS in Statistics</p><span class="org">Wuhan University of Technology, Wuhan, China</span><p><span class="todo">thesis or focus area</span></p></li>
+  <li class="current"><span class="when">2023 – 2027 (expected)</span><p class="title">MSc in Computer Science</p><span class="org">Makerere University, Kampala, Uganda</span><p>Specialisation: Data Science and Artificial Intelligence. Research: privacy-preserving machine learning for mobile money fraud detection.</p></li>
+  <li><span class="when">2017 – 2020</span><p class="title">B.Sc. in Statistics</p><span class="org">Makerere University, Kampala, Uganda</span><p>Major: Statistical Computing. CGPA 3.9 / 5.0 (Second Class Upper).</p></li>
+</ol>
 
-Gideon Nakibinge is an MSc candidate in Computer Science at Makerere University, specialising in Data Science and Artificial Intelligence, and is also pursuing an MS in Statistics at Wuhan University of Technology, China (since October 2026). His research focuses on privacy-preserving machine learning, particularly secure fraud detection in mobile money systems using homomorphic encryption and modern machine learning models, with further interests in AI for health and climate. He holds a B.Sc. in Statistics (Statistical Computing) from Makerere University and works as a Data Analyst at Save the Children International, where he leads data design, analysis and monitoring to support evidence-based decision-making.
+<h2>Professional experience</h2>
+<ol class="timeline">
+  <li class="current"><span class="when">2022 – present</span><p class="title">Data Analyst</p><span class="org">Save the Children International</span><p>Saving Women and Premature Babies (SWAP) project. Design and review of quantitative and qualitative assessment tools; oversight of data collection and analysis; monitoring, evaluation and research to support evidence-based decision-making.</p></li>
+  <li><span class="when">Jan – Jun 2025</span><p class="title">Quantitative Researcher</p><span class="org">Vashi Impact Group (consultancy)</span></li>
+  <li><span class="when">2021 – 2022</span><p class="title">Data Analyst</p><span class="org">Bronkar (U) Limited (consultancy)</span></li>
+</ol>
 
-## Education
+<h2>Research</h2>
+<ul>
+  <li><strong>Privacy-preserving ML for mobile money fraud detection</strong> (MSc research, in progress)</li>
+  <li><strong>MS in Statistics research</strong> (in progress) <span class="todo">project title</span></li>
+  <li><strong>Trustworthy deep learning for stock index forecasting</strong> (co-authored manuscript)</li>
+</ul>
+<p>Details on the <a href="{{ '/research/' | relative_url }}">Research</a> page; papers on the <a href="{{ '/publications/' | relative_url }}">Publications</a> page.</p>
 
-<div class="entry">
-  <div class="when">Oct 2026 – present</div>
-  <div class="what">
-    <p class="title">MS in Statistics <span class="status">In progress</span></p>
-    <p class="where">Wuhan University of Technology, Wuhan, China</p>
-    <p><span class="todo">Thesis or focus area</span></p>
-  </div>
 </div>
-
-<div class="entry">
-  <div class="when">2023 – 2027 (expected)</div>
-  <div class="what">
-    <p class="title">MSc in Computer Science <span class="status">In progress</span></p>
-    <p class="where">Makerere University, Kampala, Uganda</p>
-    <p>Specialisation: Data Science and Artificial Intelligence</p>
-    <p>Research: privacy-preserving machine learning for mobile money fraud detection</p>
+<aside>
+  <div class="panel">
+    <h3>Contact</h3>
+    <ul class="plain-list">
+      <li><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></li>
+      <li>{{ site.author.phone }}</li>
+      <li><a href="https://github.com/{{ site.author.github }}">github.com/{{ site.author.github }}</a></li>
+    </ul>
+    <p class="small" style="margin:.9rem 0 0"><span class="todo">Add full PDF CV link</span></p>
   </div>
-</div>
-
-<div class="entry">
-  <div class="when">2017 – 2020</div>
-  <div class="what">
-    <p class="title">B.Sc. in Statistics</p>
-    <p class="where">Makerere University, Kampala, Uganda</p>
-    <p>Major: Statistical Computing. CGPA 3.9 / 5.0 (Second Class Upper)</p>
+  <div class="panel">
+    <h3>Skills</h3>
+    <ul class="chips"><li>Statistical modelling</li><li>Survey design</li><li>M&amp;E</li><li>XGBoost</li><li>Deep learning</li><li>Explainable AI</li><li>Homomorphic encryption</li></ul>
+    <p class="small" style="margin:.9rem 0 0"><span class="todo">Add languages and tools</span></p>
   </div>
-</div>
-
-## Research projects
-
-- **Privacy-preserving machine learning for mobile money fraud detection** (MSc research, in progress)
-- **MS in Statistics research** (in progress) <span class="todo">project title</span>
-- **Trustworthy deep learning for stock index forecasting** (co-authored manuscript)
-
-See [Research]({{ '/research/' | relative_url }}) for details.
-
-## Professional experience
-
-<div class="entry">
-  <div class="when">2022 – present</div>
-  <div class="what">
-    <p class="title">Data Analyst</p>
-    <p class="where">Save the Children International</p>
-    <p>Saving Women and Premature Babies (SWAP) project. Design and review of quantitative and qualitative assessment tools; oversight of data collection and analysis; monitoring, evaluation and research to support evidence-based decision-making.</p>
+  <div class="panel">
+    <h3>Affiliations</h3>
+    <ul class="plain-list">
+      <li>Uganda Statistical Society</li>
+      <li>African Data Science Association</li>
+      <li>AI for Finance Research Group, Makerere University</li>
+      <li>Python Uganda</li>
+    </ul>
   </div>
-</div>
-
-<div class="entry">
-  <div class="when">Jan – Jun 2025</div>
-  <div class="what">
-    <p class="title">Quantitative Researcher</p>
-    <p class="where">Vashi Impact Group (consultancy)</p>
-  </div>
-</div>
-
-<div class="entry">
-  <div class="when">2021 – 2022</div>
-  <div class="what">
-    <p class="title">Data Analyst</p>
-    <p class="where">Bronkar (U) Limited (consultancy)</p>
-  </div>
-</div>
-
-## Publications
-
-See [Publications]({{ '/publications/' | relative_url }}).
-
-## Professional affiliations
-
-- Uganda Statistical Society
-- African Data Science Association
-- AI for Finance Research Group, Makerere University
-- Python Uganda
-
-## Technical skills
-
-<p><span class="todo">Add tools you use, e.g. Python, R, SQL, Stata, SPSS, XGBoost, PyTorch, homomorphic-encryption libraries (TenSEAL, OpenFHE), ODK/KoboToolbox</span></p>
+</aside>
+</div></div>
