@@ -20,6 +20,7 @@ description: >-
     <p>Mobile money is the backbone of digital payments across East Africa, and fraud detection on these platforms depends on highly sensitive transaction data. This project studies how fraud-detection models can be trained and evaluated on <strong>homomorphically encrypted</strong> transaction data, allowing a third party to compute on the data without ever seeing it in plaintext.</p>
     <p>The system runs <strong>encrypted inference</strong> for both gradient-boosted trees (XGBoost) and a neural network. On the MoMTSim synthetic mobile money dataset (about 1.7 million transactions), the encrypted models make exactly the same decisions as their unencrypted versions, at about 28 ms per transaction for encrypted XGBoost; the encrypted neural network scores over 340,000 transactions in under a minute in batch mode. The dissertation also adds account-history features to improve detection of rare fraud cases.</p>
     <ul class="chips mono"><li>homomorphic encryption</li><li>privacy-preserving ML</li><li>XGBoost</li><li>fraud detection</li><li>encrypted inference</li></ul>
+    <p class="small">Related: <a href="#dp-credit">differentially private credit risk prediction</a> (under review).</p>
   </div>
   <aside><dl>
     <dt>Programme</dt><dd>MSc Computer Science, Makerere University</dd>
@@ -49,6 +50,20 @@ description: >-
 </article>
 
 <h2>Earlier and ongoing work</h2>
+
+<article class="project" id="dp-credit">
+  <div>
+    <span class="status">Under review</span>
+    <h3>Credit Risk Prediction with Differentially Private Machine Learning and Synthetic Data</h3>
+    <p>Credit scoring needs data that is often scarce and tightly regulated. This study examines the <strong>privacy–utility trade-off</strong> in credit risk modelling by generating synthetic loan data with Conditional Tabular GANs (CTGAN) and training <strong>differentially private</strong> classifiers, including DP variants of logistic regression, decision trees and Gaussian naive Bayes.</p>
+    <ul class="chips mono"><li>differential privacy</li><li>synthetic data</li><li>CTGAN</li><li>credit scoring</li></ul>
+  </div>
+  <aside><dl>
+    <dt>Authors</dt><dd>B. Lakot, G. Nakibinge, D. Azamuke, M. Katarahweire, E. Bainomugisha</dd>
+    <dt>Affiliation</dt><dd>Department of Computer Science, Makerere University</dd>
+    <dt>Status</dt><dd>Under review · <a href="{{ '/publications/' | relative_url }}">Publications</a></dd>
+  </dl></aside>
+</article>
 
 <article class="project" id="forecasting">
   <div>
