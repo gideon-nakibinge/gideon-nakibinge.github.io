@@ -34,6 +34,7 @@ description: Curriculum vitae of Gideon Nakibinge.
 
 <h2>Research</h2>
 <ul>
+  <li><strong>Credit risk prediction with differentially private ML and synthetic data</strong> (co-author, under review)</li>
   <li><strong>Privacy-preserving ML for mobile money fraud detection</strong> (MSc dissertation, final revision; <a href="https://github.com/NAKIBINGEGIDEON/privacy-preserving-fraud-detection">code</a>)</li>
   <li><strong>Offline multi-objective optimization</strong> (MS Statistics research, Wuhan University of Technology, in progress)</li>
   <li><strong>Trustworthy deep learning for stock index forecasting</strong> (co-authored manuscript)</li>

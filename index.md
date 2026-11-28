@@ -62,7 +62,7 @@ description: >-
       <div class="panel">
         <h3>Research interests</h3>
         <ul class="chips">
-          <li>Privacy-preserving ML</li><li>Homomorphic encryption</li><li>Fraud detection</li>
+          <li>Privacy-preserving ML</li><li>Homomorphic encryption</li><li>Differential privacy</li><li>Synthetic data</li><li>Fraud detection</li>
           <li>Digital financial services</li><li>Multi-objective optimization</li><li>Data optimization</li><li>Statistical learning</li><li>Explainable AI</li>
           <li>Time-series forecasting</li><li>AI for health</li><li>AI for climate</li>
         </ul>
@@ -122,7 +122,7 @@ description: >-
       </div>
       <div class="panel">
         <h3><span class="ix">03</span> Privacy &amp; security</h3>
-        <ul class="chips"><li>Homomorphic encryption</li><li>Privacy-preserving ML</li><li>Secure analytics on sensitive data</li></ul>
+        <ul class="chips"><li>Homomorphic encryption</li><li>Privacy-preserving ML</li><li>Differential privacy</li><li>Synthetic data (CTGAN)</li><li>Secure analytics on sensitive data</li></ul>
       </div>
     </div>
     <p class="small muted" style="margin-top:1rem"><span class="todo">Add programming languages and tools, e.g. Python, R, SQL, Stata, TenSEAL</span></p>
