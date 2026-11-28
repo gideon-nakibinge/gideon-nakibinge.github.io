@@ -18,7 +18,7 @@
   <meta property="og:title" content="{% if page.url == '/' %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}">
   <meta property="og:description" content="{{ desc | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <meta property="og:image" content="{{ '/assets/images/gideon.jpg' | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/images/gideon-520.jpg' | absolute_url }}">
   <meta name="twitter:card" content="summary">
 
   <!-- Structured data for search engines -->
@@ -30,7 +30,7 @@
     "jobTitle": "{{ site.author.role }}",
     "affiliation": { "@type": "CollegeOrUniversity", "name": "Makerere University" },
     "url": "{{ site.url }}",
-    "image": "{{ '/assets/images/gideon.jpg' | absolute_url }}",
+    "image": "{{ '/assets/images/gideon-520.jpg' | absolute_url }}",
     "sameAs": ["https://github.com/{{ site.author.github }}"]
   }
   </script>
@@ -38,15 +38,15 @@
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/favicon.png' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
-<body>
+<body class="{% if page.url == '/' %}is-home{% endif %}">
   <a class="skip-link" href="#content">Skip to content</a>
 
   <header class="site-header">
-    <div class="site-header-inner">
-      <a class="site-name" href="{{ '/' | relative_url }}">{{ site.author.name }}</a>
+    <div class="wrap site-header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true">GN</span><span>{{ site.author.name }}</span></a>
       <nav class="site-nav" aria-label="Main">
         <ul>
           {% for item in site.nav_items %}
@@ -57,15 +57,20 @@
     </div>
   </header>
 
-  <div class="site-content">
-    {% include sidebar.html %}
-    <main id="content" class="main">
-      {{ content }}
-    </main>
-  </div>
+  <main id="content">
+    {% unless page.url == "/" %}{% include page-header.html %}{% endunless %}
+    {{ content }}
+  </main>
 
   <footer class="site-footer">
-    <div class="site-footer-inner">
+    <div class="wrap site-footer-inner">
+      <div>
+        <p class="footer-name">{{ site.author.name }}</p>
+        <p class="footer-meta">{{ site.author.role }} · {{ site.author.location }}</p>
+      </div>
+      {% include social.html %}
+    </div>
+    <div class="wrap footer-base">
       <span>&copy; {{ site.time | date: "%Y" }} {{ site.author.name }}</span>
       <span>Last updated {{ site.time | date: "%B %Y" }}</span>
     </div>

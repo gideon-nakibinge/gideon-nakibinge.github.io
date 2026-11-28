@@ -1,0 +1,8 @@
+{% assign a = site.author %}
+<ul class="social">
+  <li><a href="mailto:{{ a.email }}" aria-label="Email">{% include icon.html name="mail" %}</a></li>
+  <li><a href="https://github.com/{{ a.github }}" aria-label="GitHub">{% include icon.html name="github" %}</a></li>
+  {% if a.google_scholar != "" %}<li><a href="{{ a.google_scholar }}" aria-label="Google Scholar">{% include icon.html name="scholar" %}</a></li>{% endif %}
+  {% if a.orcid != "" %}<li><a href="https://orcid.org/{{ a.orcid }}" aria-label="ORCID">{% include icon.html name="orcid" %}</a></li>{% endif %}
+  {% if a.linkedin != "" %}<li><a href="https://www.linkedin.com/in/{{ a.linkedin }}" aria-label="LinkedIn">{% include icon.html name="linkedin" %}</a></li>{% endif %}
+</ul>

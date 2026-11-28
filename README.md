@@ -11,7 +11,7 @@ Personal academic website of Gideon Nakibinge, built with Jekyll and served by G
 | `publications.md` | Publications and manuscripts |
 | `cv.md` | Curriculum vitae |
 | `_config.yml` | Site title, navigation, and contact details shown in the sidebar |
-| `_layouts/default.html`, `_includes/sidebar.html` | Page template and profile sidebar |
+| `_layouts/default.html`, `_includes/` | Page template, header/footer, icons, project cards and SVG data visuals |
 | `assets/css/style.css` | Styles |
 
 Contact details and profile links (Google Scholar, ORCID, LinkedIn, Medium) live under `author:` in `_config.yml`; empty values are hidden.

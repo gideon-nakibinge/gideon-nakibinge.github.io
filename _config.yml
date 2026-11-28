@@ -14,7 +14,7 @@ markdown: kramdown
 # ── Author profile (used by the sidebar on every page) ──
 author:
   name: "Gideon Nakibinge"
-  role: "Graduate Researcher"
+  role: "Data Scientist & Statistician"
   affiliation:
     - "Department of Computer Science, Makerere University, Kampala"
     - "MS Statistics, Wuhan University of Technology, Wuhan"
