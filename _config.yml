@@ -1,26 +1,50 @@
-# ───────────────────────────────────────
-# Basic site configuration
-# ───────────────────────────────────────
-
-# The text that appears in the browser tab
-title: "Gideon Nakibinge’s site"
-
-# If you publish from the “my-academic-site” repo under
-# https://<username>.github.io/my-academic-site
+# ─────────────────────────────────────────────────────────
+# Site configuration — Gideon Nakibinge
+# ─────────────────────────────────────────────────────────
+title: "Gideon Nakibinge"
+description: >-
+  Gideon Nakibinge — graduate researcher in statistics and privacy-preserving
+  machine learning at Makerere University (Uganda) and Wuhan University of
+  Technology (China).
+url: "https://gideon-nakibinge.github.io"
 baseurl: ""
-# If you publish at https://<username>.github.io/ (root),
-# change to: baseurl: ""
+lang: en
+markdown: kramdown
 
-markdown: kramdown           # default Markdown engine
+# ── Author profile (used by the sidebar on every page) ──
+author:
+  name: "Gideon Nakibinge"
+  role: "Graduate Researcher"
+  affiliation:
+    - "Department of Computer Science, Makerere University, Kampala"
+    - "MS Statistics, Wuhan University of Technology, Wuhan"
+  location: "Kampala, Uganda"
+  # TODO(gideon): confirm which address is current; pages previously listed three different ones.
+  email: "nakibinge.gideon.s@gmail.com"
+  phone: "+256 777 091 052"
+  github: "gideon-nakibinge"
+  # Fill these in to show them in the sidebar; leave empty to hide.
+  google_scholar: ""   # e.g. https://scholar.google.com/citations?user=XXXX
+  orcid: ""            # e.g. 0000-0000-0000-0000
+  linkedin: ""         # e.g. gideon-nakibinge
+  medium: ""           # e.g. @gideon-nakibinge
 
-# Left-to-right navigation bar items
+# ── Top navigation ──
 nav_items:
-  - name: Home
+  - name: About
     url: /
-  - name: Projects
-    url: /projects/
-  - name: Blog
-    url: /blog/
+  - name: Research
+    url: /research/
+  - name: Publications
+    url: /publications/
   - name: CV
     url: /cv/
 
+exclude:
+  - README.md
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
