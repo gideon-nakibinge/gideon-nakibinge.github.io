@@ -37,8 +37,20 @@ nav_items:
     url: /research/
   - name: Publications
     url: /publications/
+  - name: Blog
+    url: /blog/
   - name: CV
     url: /cv/
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+# ── Blog ──
+# New posts go in _posts/ as YYYY-MM-DD-title.md (see README).
+permalink: /blog/:year/:month/:title/
+feed:
+  path: /feed.xml
 
 exclude:
   - README.md
@@ -48,3 +60,8 @@ defaults:
       path: ""
     values:
       layout: default
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

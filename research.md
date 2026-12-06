@@ -45,7 +45,6 @@ description: >-
     <dt>Started</dt><dd>October 2026</dd>
     <dt>Output</dt><dd>Paper 1 in preparation</dd>
     <dt>Funding</dt><dd>Chinese Government (CSC) Scholarship</dd>
-    <dt>Supervisor</dt><dd><span class="todo">to add</span></dd>
   </dl></aside>
 </article>
 
@@ -74,7 +73,7 @@ description: >-
   </div>
   <aside><dl>
     <dt>Role</dt><dd>Co-author</dd>
-    <dt>Status</dt><dd><span class="todo">submitted / published, venue</span></dd>
+    <dt>Status</dt><dd>Manuscript</dd>
   </dl></aside>
 </article>
 
