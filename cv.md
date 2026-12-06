@@ -50,12 +50,15 @@ description: Curriculum vitae of Gideon Nakibinge.
       <li>{{ site.author.phone }}</li>
       <li><a href="https://github.com/{{ site.author.github }}">github.com/{{ site.author.github }}</a></li>
     </ul>
-    <p class="small" style="margin:.9rem 0 0"><span class="todo">Add full PDF CV link</span></p>
+    <button type="button" class="btn btn-ghost btn-sm" onclick="window.print()" style="margin-top:1rem">{% include icon.html name="download" %} Save CV as PDF</button>
   </div>
   <div class="panel">
     <h3>Skills</h3>
     <ul class="chips"><li>Statistical modelling</li><li>Survey design</li><li>M&amp;E</li><li>XGBoost</li><li>Deep learning</li><li>Explainable AI</li><li>Homomorphic encryption</li><li>Multi-objective optimization</li><li>Surrogate modelling</li></ul>
-    <p class="small" style="margin:.9rem 0 0"><span class="todo">Add languages and tools</span></p>
+  </div>
+  <div class="panel">
+    <h3>Languages &amp; tools</h3>
+    <ul class="chips"><li>Python</li><li>R</li><li>SQL</li><li>Stata</li><li>TenSEAL</li><li>Git &amp; GitHub</li></ul>
   </div>
   <div class="panel">
     <h3>Affiliations</h3>

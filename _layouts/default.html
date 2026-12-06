@@ -14,7 +14,7 @@
   <link rel="canonical" href="{{ page.url | absolute_url }}">
 
   <!-- Open Graph / social preview -->
-  <meta property="og:type" content="profile">
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}profile{% endif %}">
   <meta property="og:title" content="{% if page.url == '/' %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}">
   <meta property="og:description" content="{{ desc | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
@@ -42,6 +42,7 @@
     /* Apply a saved light/dark choice before first paint (no flash). */
     (function(){try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
+  {% feed_meta %}
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/favicon.png' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -58,7 +59,7 @@
         <nav class="site-nav" aria-label="Main">
           <ul>
             {% for item in site.nav_items %}
-            <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.name }}</a></li>
+            <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url or item.url == "/blog/" and page.layout == "post" %} aria-current="page"{% endif %}>{{ item.name }}</a></li>
             {% endfor %}
           </ul>
         </nav>
@@ -71,7 +72,7 @@
   </header>
 
   <main id="content">
-    {% unless page.url == "/" %}{% include page-header.html %}{% endunless %}
+    {% unless page.url == "/" or page.layout == "post" %}{% include page-header.html %}{% endunless %}
     {{ content }}
   </main>
 

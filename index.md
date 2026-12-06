@@ -123,8 +123,11 @@ description: >-
         <h3><span class="ix">03</span> Privacy &amp; security</h3>
         <ul class="chips"><li>Homomorphic encryption</li><li>Privacy-preserving ML</li><li>Differential privacy</li><li>Synthetic data (CTGAN)</li><li>Secure analytics on sensitive data</li></ul>
       </div>
+      <div class="panel">
+        <h3><span class="ix">04</span> Languages &amp; tools</h3>
+        <ul class="chips"><li>Python</li><li>R</li><li>SQL</li><li>Stata</li><li>TenSEAL</li><li>Git &amp; GitHub</li></ul>
+      </div>
     </div>
-    <p class="small muted" style="margin-top:1rem"><span class="todo">Add programming languages and tools, e.g. Python, R, SQL, Stata, TenSEAL</span></p>
   </div>
 </section>
 
@@ -178,6 +181,27 @@ description: >-
     </ul>
   </div>
 </section>
+
+{% if site.posts.size > 0 %}
+<section class="section" id="writing" style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker">Writing</p>
+    <div class="section-head">
+      <h2>Latest from the blog</h2>
+      <a class="more" href="{{ '/blog/' | relative_url }}">All posts {% include icon.html name="arrow" %}</a>
+    </div>
+    <div class="post-cards">
+      {% for post in site.posts limit:3 %}
+      <article class="post-card">
+        <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 28 }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
 
 <section class="section" style="padding-top:0">
   <div class="wrap">
