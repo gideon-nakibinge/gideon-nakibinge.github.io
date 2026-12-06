@@ -16,7 +16,7 @@ description: Curriculum vitae of Gideon Nakibinge.
 <ol class="timeline">
   <li class="current"><span class="when">Oct 2026 – present</span><p class="title">MS in Statistics</p><span class="org">Wuhan University of Technology, Wuhan, China</span><p>Research: data optimization, currently offline multi-objective optimization. Funded by the Chinese Government (CSC) Scholarship.</p></li>
   <li class="current"><span class="when">2023 – 2027 (expected)</span><p class="title">MSc in Computer Science</p><span class="org">Makerere University, Kampala, Uganda</span><p>Specialisation: Data Science and Artificial Intelligence. Dissertation: privacy-preserving machine learning for mobile money fraud detection (encrypted XGBoost and neural-network inference). Supervisor: Mr. Denish Azamuke. <a href="https://github.com/NAKIBINGEGIDEON/privacy-preserving-fraud-detection">Code</a>.</p></li>
-  <li><span class="when">2017 – 2020</span><p class="title">B.Sc. in Statistics</p><span class="org">Makerere University, Kampala, Uganda</span><p>Major: Statistical Computing. CGPA 3.9 / 5.0 (Second Class Upper).</p></li>
+  <li><span class="when">2017 – 2020</span><p class="title">B.Sc. in Statistics</p><span class="org">Makerere University, Kampala, Uganda</span><p>Major: Statistical Computing.</p></li>
 </ol>
 
 <h2>Honors &amp; awards</h2>

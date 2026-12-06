@@ -189,7 +189,7 @@ a:hover{color:var(--accent-strong);text-decoration:underline;text-decoration-thi
 /* ── Stats strip ──────────────────────────────────────── */
 .stats{position:relative;margin-top:-2.6rem;z-index:2;}
 .stats-grid{
-  display:grid;grid-template-columns:repeat(4,1fr);background:var(--surface);
+  display:grid;grid-template-columns:repeat(3,1fr);background:var(--surface);
   border:1px solid var(--rule);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;
 }
 .stat{padding:1.4rem 1.5rem;border-right:1px solid var(--rule);}
@@ -198,9 +198,9 @@ a:hover{color:var(--accent-strong);text-decoration:underline;text-decoration-thi
 .stat .num small{font:500 .5em/1 var(--sans);color:var(--muted);margin-left:.15rem;}
 .stat .lbl{display:block;margin-top:.4rem;color:var(--muted);font-size:.86rem;line-height:1.45;}
 @media (max-width:860px){
-  .stats-grid{grid-template-columns:repeat(2,1fr);}
-  .stat:nth-child(2){border-right:0;}
-  .stat:nth-child(-n+2){border-bottom:1px solid var(--rule);}
+  .stats-grid{grid-template-columns:1fr;}
+  .stat{border-right:0;border-bottom:1px solid var(--rule);}
+  .stat:last-child{border-bottom:0;}
   .stat{padding:1.1rem 1.15rem;}
   .stat .num{font-size:1.6rem;}
 }

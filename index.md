@@ -41,7 +41,6 @@ description: >-
     <div class="stats-grid">
       <div class="stat"><span class="num">5<small>+ yrs</small></span><span class="lbl">Applied data analysis in research and development</span></div>
       <div class="stat"><span class="num">2</span><span class="lbl">Graduate programmes in progress: CS and Statistics</span></div>
-      <div class="stat"><span class="num">3.9<small>/5</small></span><span class="lbl">CGPA, B.Sc. Statistics, Makerere University</span></div>
       <div class="stat"><span class="num">CSC</span><span class="lbl">Chinese Government Scholarship recipient</span></div>
     </div>
   </div>
@@ -147,7 +146,7 @@ description: >-
       <ol class="timeline">
         <li class="current"><span class="when">Oct 2026 – present</span><p class="title">MS in Statistics</p><span class="org">Wuhan University of Technology</span><p>Data optimization · Chinese Government (CSC) Scholarship</p></li>
         <li class="current"><span class="when">2023 – 2027 (expected)</span><p class="title">MSc in Computer Science</p><span class="org">Makerere University</span><p>Data Science &amp; AI</p></li>
-        <li><span class="when">2017 – 2020</span><p class="title">B.Sc. in Statistics</p><span class="org">Makerere University</span><p>Statistical Computing · CGPA 3.9/5.0</p></li>
+        <li><span class="when">2017 – 2020</span><p class="title">B.Sc. in Statistics</p><span class="org">Makerere University</span><p>Statistical Computing</p></li>
       </ol>
     </div>
   </div>
