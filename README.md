@@ -1,6 +1,7 @@
 # gideon-nakibinge.github.io
 
 Personal academic website of Gideon Nakibinge, built with Jekyll and served by GitHub Pages.
+Live at **https://gideonnakibinge.me** (custom domain set by the `CNAME` file; DNS is managed at Namecheap).
 
 ## Structure
 
